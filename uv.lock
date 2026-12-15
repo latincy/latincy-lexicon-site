@@ -434,11 +434,11 @@ wheels = [
 
 [[package]]
 name = "latincy-lexicon"
-version = "0.13.0"
+version = "0.14.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9f/2f/ff5bbf8cb33d31d25b8da2a8a1ca26b7d93689011b407f17fbc39bcb280a/latincy_lexicon-0.13.0.tar.gz", hash = "sha256:93928c2637d28cc442f24991470766542956e1929111cc10eea79aeaf0397aaf", size = 19118727, upload-time = "2026-10-05T17:50:52.498Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/95/31/d4dc79e0105a461f5056d2c87b35f9647cb626619c9f90c76d0c8bdcef4e/latincy_lexicon-0.14.0.tar.gz", hash = "sha256:1a9a02c223a217bcc279aff28f67e8eb096314602e8273d16556da3bee6de752", size = 19031018, upload-time = "2026-12-09T19:07:49.829Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4a/cf/5a77cbe4585bebe9fc4aa9b46c90d2c38a2f60c7167aa05fcfb4ac962d67/latincy_lexicon-0.13.0-py3-none-any.whl", hash = "sha256:962be222c37893e8c8ada5581e0fb7ed1c96ade5d04eaeabbd044374945c7938", size = 18964677, upload-time = "2026-10-05T17:50:50.098Z" },
+    { url = "https://files.pythonhosted.org/packages/c7/3e/8901e688258e8008b91bd24afabcd979d6fda4d9b7e21c588acfb6ec1d54/latincy_lexicon-0.14.0-py3-none-any.whl", hash = "sha256:8cd79af3a39621b5f43f747d1a5f66e3d5d48238d6b4f960aa5d6f8b41aeac56", size = 18985867, upload-time = "2026-12-09T19:07:46.698Z" },
 ]
 
 [[package]]
@@ -481,7 +481,7 @@ requires-dist = [
     { name = "jinja2", specifier = ">=3.1" },
     { name = "la-core-web-lg", marker = "extra == 'models'", url = "https://huggingface.co/latincy/la_core_web_lg/resolve/main/la_core_web_lg-3.9.8-py3-none-any.whl" },
     { name = "la-core-web-sm", marker = "extra == 'test-models'", url = "https://huggingface.co/latincy/la_core_web_sm/resolve/main/la_core_web_sm-3.9.8-py3-none-any.whl" },
-    { name = "latincy-lexicon", specifier = ">=0.13.0" },
+    { name = "latincy-lexicon", specifier = ">=0.14.0" },
     { name = "passlib", extras = ["apache"], specifier = ">=1.7" },
     { name = "pydantic", specifier = ">=2.8" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.3" },
